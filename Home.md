@@ -9,4 +9,4 @@ Welcome to the octavetui.vim wiki!
            ¯´
 ```
 
-<img width="960" alt="image" src="https://user-images.githubusercontent.com/37762193/221892507-989a53a8-d3e5-444d-8045-6340154110d2.png">
+<img width="960" alt="Screenshot 2023-03-10 165632" src="https://user-images.githubusercontent.com/37762193/224270959-b5920ef1-a46f-4bcf-a2b8-da2d563049b6.png">
